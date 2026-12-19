@@ -1,1242 +1,253 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Guled Ahmed | Software Developer</title>
-
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
-
-
-<style>
-
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Inter,sans-serif;
-}
-
-
-body{
-
-background:#050816;
-color:white;
-overflow-x:hidden;
-
-}
-
-
-
-
-body:before{
-
-content:"";
-position:fixed;
-
-width:800px;
-height:800px;
-
-background:
-radial-gradient(circle,#00eaff55,transparent 60%);
-
-top:-300px;
-left:-200px;
-
-filter:blur(80px);
-
-z-index:-2;
-
-}
-
-
-
-
-body:after{
-
-content:"";
-position:fixed;
-
-width:800px;
-height:800px;
-
-background:
-radial-gradient(circle,#8b5cf655,transparent 60%);
-
-bottom:-300px;
-right:-200px;
-
-filter:blur(100px);
-
-z-index:-2;
-
-}
-
-
-
-
-
-#particles{
-
-position:fixed;
-width:100%;
-height:100%;
-z-index:-1;
-
-}
-
-
-
-
-header{
-
-padding:30px 8%;
-
-}
-
-
-
-nav{
-
-display:flex;
-justify-content:space-between;
-align-items:center;
-
-}
-
-
-
-.logo{
-
-font-size:40px;
-font-weight:900;
-
-}
-
-
-.logo span{
-
-color:#00eaff;
-
-}
-
-
-
-
-.links a{
-
-color:white;
-text-decoration:none;
-margin-left:30px;
-opacity:.8;
-
-}
-
-
-
-.links a:hover{
-
-color:#00eaff;
-
-}
-
-
-
-
-
-/* BIG NAME */
-
-
-.name-banner{
-
-text-align:center;
-padding:50px 20px;
-
-}
-
-
-
-.name-banner h1{
-
-font-size:90px;
-font-weight:900;
-letter-spacing:15px;
-
-background:
-linear-gradient(
-90deg,
-#00eaff,
-#7b61ff,
-#ff4fd8
-);
-
--webkit-background-clip:text;
-color:transparent;
-
-}
-
-
-
-.name-banner span{
-
-display:block;
-
-}
-
-
-
-.name-banner p{
-
-margin-top:20px;
-
-letter-spacing:5px;
-
-color:#94a3b8;
-
-}
-
-
-
-
-
-/* HERO */
-
-
-.hero{
-
-display:flex;
-align-items:center;
-justify-content:center;
-
-gap:100px;
-
-padding:50px 8%;
-
-}
-
-
-
-
-
-.hero-image{
-
-position:relative;
-
-}
-
-
-
-
-
-.profile{
-
-width:250px;
-height:250px;
-
-border-radius:50%;
-
-object-fit:cover;
-
-border:8px solid #050816;
-
-position:relative;
-
-z-index:2;
-
-}
-
-
-
-
-
-.ring{
-
-position:absolute;
-
-width:280px;
-height:280px;
-
-border-radius:50%;
-
-background:
-linear-gradient(
-45deg,
-#00eaff,
-#7b61ff,
-#ff4fd8
-);
-
-animation:spin 8s linear infinite;
-
-}
-
-
-
-
-
-@keyframes spin{
-
-100%{
-transform:rotate(360deg);
-}
-
-}
-
-
-
-
-
-
-.hero-text{
-
-max-width:600px;
-
-}
-
-
-
-.hero-text h1{
-
-font-size:65px;
-
-background:
-linear-gradient(
-90deg,
-#00eaff,
-#ff4fd8
-);
-
--webkit-background-clip:text;
-color:transparent;
-
-}
-
-
-
-
-.hero-text h2{
-
-color:#00eaff;
-
-margin:20px 0;
-
-height:40px;
-
-}
-
-
-
-
-.hero-text p{
-
-line-height:1.8;
-
-color:#cbd5e1;
-
-}
-
-
-
-
-button{
-
-margin-top:30px;
-
-padding:15px 35px;
-
-border:none;
-
-border-radius:50px;
-
-background:
-linear-gradient(
-90deg,
-#00eaff,
-#7b61ff
-);
-
-color:white;
-
-cursor:pointer;
-
-font-size:16px;
-
-}
-
-
-
-.outline{
-
-background:none;
-
-border:1px solid #00eaff;
-
-}
-
-
-
-
-
-.social{
-
-margin-top:30px;
-
-display:flex;
-
-gap:25px;
-
-color:#00eaff;
-
-}
-
-
-
-
-
-
-
-/* STATS */
-
-
-.stats{
-
-padding:50px 8%;
-
-display:grid;
-
-grid-template-columns:repeat(4,1fr);
-
-gap:20px;
-
-}
-
-
-
-.stats div{
-
-background:#ffffff12;
-
-padding:30px;
-
-border-radius:20px;
-
-text-align:center;
-
-backdrop-filter:blur(20px);
-
-}
-
-
-
-.stats h2{
-
-font-size:40px;
-
-color:#00eaff;
-
-}
-
-
-
-
-
-
-
-
-
-/* CARDS */
-
-
-.grid{
-
-padding:40px 8%;
-
-display:grid;
-
-grid-template-columns:repeat(2,1fr);
-
-gap:30px;
-
-}
-
-
-
-
-.card{
-
-background:#ffffff10;
-
-border:1px solid #ffffff20;
-
-padding:35px;
-
-border-radius:25px;
-
-backdrop-filter:blur(20px);
-
-transition:.4s;
-
-}
-
-
-
-
-.card:hover{
-
-transform:translateY(-10px);
-
-box-shadow:
-0 0 40px #00eaff55;
-
-}
-
-
-
-.card h2{
-
-color:#00eaff;
-
-margin-bottom:25px;
-
-}
-
-
-
-
-
-
-.skills{
-
-display:flex;
-
-gap:20px;
-
-flex-wrap:wrap;
-
-}
-
-
-
-
-.circle{
-
-width:110px;
-
-height:110px;
-
-border-radius:50%;
-
-display:flex;
-
-flex-direction:column;
-
-justify-content:center;
-
-align-items:center;
-
-background:
-conic-gradient(
-#00eaff 90%,
-#222 0
-);
-
-}
-
-
-
-
-.circle span{
-
-font-size:12px;
-
-}
-
-
-
-
-
-.code pre{
-
-color:#00ff99;
-
-font-size:15px;
-
-}
-
-
-
-
-
-.project{
-
-background:#ffffff10;
-
-padding:20px;
-
-border-radius:15px;
-
-margin:15px 0;
-
-}
-
-
-
-
-
-.project:hover{
-
-background:#ffffff20;
-
-}
-
-
-
-
-
-.contact{
-
-text-align:center;
-
-padding:80px 20px;
-
-}
-
-
-
-
-
-.contact h1{
-
-font-size:45px;
-
-}
-
-
-
-
-footer{
-
-text-align:center;
-
-padding:30px;
-
-color:#94a3b8;
-
-}
-
-
-
-
-
-
-
-@media(max-width:900px){
-
-
-.name-banner h1{
-
-font-size:45px;
-
-letter-spacing:8px;
-
-}
-
-
-
-.hero{
-
-flex-direction:column;
-
-text-align:center;
-
-}
-
-
-
-.hero-text h1{
-
-font-size:45px;
-
-}
-
-
-
-.grid{
-
-grid-template-columns:1fr;
-
-}
-
-
-
-.stats{
-
-grid-template-columns:repeat(2,1fr);
-
-}
-
-
-
-.links{
-
-display:none;
-
-}
-
-
-
-}
-
-
-
-
-</style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profile of Guled Ahmed, a junior developer in London, UK.">
+  <title>Guled Ahmed | Junior Developer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-
-
-<div id="particles"></div>
-
-
-
-<header>
-
-
-<nav>
-
-
-<h2 class="logo">
-
-GA<span>.</span>
-
-</h2>
-
-
-
-<div class="links">
-
-<a href="#">Home</a>
-<a href="#">Skills</a>
-<a href="#">Projects</a>
-<a href="#">Contact</a>
-
-</div>
-
-
-</nav>
-
-
-</header>
-
-
-
-
-
-<section class="name-banner">
-
-<h1>
-
-GU L E D
-
-<span>
-AHMED
-</span>
-
-</h1>
-
-
-<p>
-
-SOFTWARE DEVELOPER • FULL STACK ENGINEER • FUTURE TECHNOLOGY BUILDER
-
-</p>
-
-
-</section>
-
-
-
-
-
-
-
-<section class="hero">
-
-
-<div class="hero-image">
-
-
-<div class="ring"></div>
-
-
-<img src="my-chatgpt-photo.png" class="profile">
-
-
-</div>
-
-
-
-
-
-<div class="hero-text">
-
-
-<h1>
-Guled Ahmed
-</h1>
-
-
-<h2>
-
-<span id="typing"></span>
-
-</h2>
-
-
-
-<p>
-
-Junior Software Developer passionate about creating modern,
-scalable and beautiful digital experiences using JavaScript,
-React, Node.js and cloud technologies.
-
-</p>
-
-
-
-
-<button>
-
-Hire Me
-
-</button>
-
-
-<button class="outline">
-
-Download CV
-
-</button>
-
-
-
-
-<div class="social">
-
-<span>GitHub</span>
-
-<span>LinkedIn</span>
-
-<span>Email</span>
-
-
-</div>
-
-
-
-</div>
-
-
-</section>
-
-
-
-
-
-
-
-
-<section class="stats">
-
-
-<div>
-
-<h2>15+</h2>
-<p>Projects</p>
-
-</div>
-
-
-<div>
-
-<h2>10+</h2>
-<p>Technologies</p>
-
-</div>
-
-
-
-<div>
-
-<h2>2+</h2>
-<p>Experience</p>
-
-</div>
-
-
-
-<div>
-
-<h2>100%</h2>
-<p>Passion</p>
-
-</div>
-
-
-</section>
-
-
-
-
-
-
-
-<section class="grid">
-
-
-<div class="card">
-
-<h2>About Me</h2>
-
-
-<p>
-
-I am Guled Ahmed, a junior software developer focused on
-building modern web applications, solving problems and
-creating clean user experiences.
-
-</p>
-
-</div>
-
-
-
-
-
-
-<div class="card">
-
-<h2>Skills</h2>
-
-
-<div class="skills">
-
-
-<div class="circle">
-
-<strong>95%</strong>
-<span>HTML</span>
-
-</div>
-
-
-
-<div class="circle">
-
-<strong>90%</strong>
-<span>JavaScript</span>
-
-</div>
-
-
-
-<div class="circle">
-
-<strong>85%</strong>
-<span>React</span>
-
-</div>
-
-
-
-<div class="circle">
-
-<strong>80%</strong>
-<span>Node</span>
-
-</div>
-
-
-
-</div>
-
-</div>
-
-
-
-
-
-
-
-
-<div class="card code">
-
-
-<h2>Developer Mode</h2>
-
-
-<pre>
-
-const developer = {
-
-name:
-"Guled Ahmed",
-
-role:
-"Software Developer",
-
-passion:
-"Building Future Technology"
-
-};
-
-</pre>
-
-
-</div>
-
-
-
-
-
-
-
-<div class="card">
-
-
-<h2>Projects</h2>
-
-
-<div class="project">
-
-<h3>AI Assistant</h3>
-
-<p>
-Smart chatbot powered by APIs.
-</p>
-
-</div>
-
-
-
-<div class="project">
-
-<h3>E-Commerce Platform</h3>
-
-<p>
-Modern full-stack shopping platform.
-</p>
-
-</div>
-
-
-
-
-<div class="project">
-
-<h3>Cloud Dashboard</h3>
-
-<p>
-Real-time analytics application.
-</p>
-
-</div>
-
-
-</div>
-
-
-
-</section>
-
-
-
-
-
-
-
-<section class="contact">
-
-
-<h1>
-Let's Build Something Amazing
-</h1>
-
-
-<p>
-guled.ahmed@email.com
-</p>
-
-
-<button>
-Contact Me
-</button>
-
-
-</section>
-
-
-
-
-
-
-<footer>
-
-© 2026 Guled Ahmed | Software Developer
-
-</footer>
-
-
-
-
-
-<script>
-
-
-const words=[
-
-"Junior Software Developer",
-
-"Full Stack Developer",
-
-"React Developer",
-
-"Future Tech Builder"
-
-];
-
-
-let i=0;
-let j=0;
-let deleting=false;
-
-
-
-function typing(){
-
-
-let word=words[i];
-
-
-if(!deleting){
-
-typingText=word.substring(0,j++);
-
-if(j>word.length){
-
-deleting=true;
-
-setTimeout(typing,1000);
-
-return;
-
-}
-
-
-}
-
-else{
-
-
-typingText=word.substring(0,j--);
-
-
-if(j<0){
-
-deleting=false;
-
-i++;
-
-if(i>=words.length)
-i=0;
-
-}
-
-}
-
-
-document.getElementById("typing").textContent=typingText;
-
-
-setTimeout(typing,deleting?50:100);
-
-
-}
-
-
-typing();
-
-
-
-
-
-for(let i=0;i<60;i++){
-
-
-let p=document.createElement("div");
-
-
-p.style.position="fixed";
-
-p.style.width="5px";
-
-p.style.height="5px";
-
-p.style.background="#00eaff";
-
-p.style.borderRadius="50%";
-
-p.style.left=Math.random()*100+"%";
-
-p.style.top=Math.random()*100+"%";
-
-p.style.opacity=Math.random();
-
-
-p.style.animation=
-`move ${5+Math.random()*10}s linear infinite`;
-
-
-document.getElementById("particles").appendChild(p);
-
-
-}
-
-
-
-
-let style=document.createElement("style");
-
-style.innerHTML=`
-
-@keyframes move{
-
-from{
-transform:translateY(0);
-}
-
-to{
-transform:translateY(-120vh);
-}
-
-}
-
-`;
-
-
-document.head.appendChild(style);
-
-
-
-</script>
-
-
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="home">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home">GA<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        Menu
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Junior Developer · London, UK</p>
+          <h1 id="hero-title">Guled Ahmed</h1>
+          <p class="hero-role">Junior Developer at Luul</p>
+          <p class="lede">
+            Junior Developer at Luul, based in London. I am on a fast-track
+            software development bootcamp, building with HTML, CSS, JavaScript
+            and React.
+          </p>
+          <div class="cta">
+            <a class="button" href="#projects">View projects</a>
+            <a class="button button-outline" href="mailto:guleda055@gmail.com">Email me</a>
+          </div>
+          <ul class="social">
+            <li>
+              <a href="https://github.com/guled2305-byte" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/guled-ahmed-b4265b307/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+            <li>
+              <a href="mailto:guleda055@gmail.com">Email</a>
+            </li>
+          </ul>
+        </div>
+        <div class="hero-aside">
+          <div class="monogram" aria-hidden="true">
+            <span>GA</span>
+          </div>
+          <ul class="meta">
+            <li>
+              <span>Based in</span>
+              London, UK
+            </li>
+            <li>
+              <span>Current role</span>
+              Junior Developer at Luul
+            </li>
+            <li>
+              <span>Bootcamp</span>
+              July 2026 – Present
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <h2 id="about-title">About</h2>
+        <div class="prose">
+          <p>
+            I am Guled Ahmed, a junior developer in London, UK. I currently
+            work as a Junior Developer at Luul, and I have been on a
+            fast-track software development bootcamp since July 2026.
+          </p>
+          <p>
+            Before this I worked as a Support Engineer at Cerco. I also
+            completed one year of Civil Engineering at London South Bank
+            University, from 2023 to 2024.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 id="skills-title">Skills</h2>
+        <p class="section-intro">
+          Skills from my bootcamp work and public repositories.
+        </p>
+        <ul class="skill-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Tailwind CSS</li>
+          <li>Linux</li>
+          <li>Git &amp; GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Projects</h2>
+        <p class="section-intro">
+          Public repositories from my portfolio and bootcamp work.
+        </p>
+        <ul class="project-list">
+          <li class="project">
+            <h3>Personal Portfolio</h3>
+            <p>A React and Vite portfolio site.</p>
+            <p class="project-links">
+              <a href="https://github.com/guled2305-byte/My-Portfolio" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            </p>
+          </li>
+          <li class="project">
+            <h3>JavaScript Bootcamp Exercises</h3>
+            <p>Bootcamp JavaScript exercises covering chapters 1 to 21.</p>
+            <p class="project-links">
+              <a href="https://github.com/guled2305-byte/javascript" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            </p>
+          </li>
+          <li class="project">
+            <h3>HTML &amp; CSS Bootcamp Exercises</h3>
+            <p>Bootcamp exercises in HTML and CSS.</p>
+            <p class="project-links">
+              <a href="https://github.com/guled2305-byte/html" target="_blank" rel="noopener noreferrer">HTML repository</a>
+              <a href="https://github.com/guled2305-byte/css" target="_blank" rel="noopener noreferrer">CSS repository</a>
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <h2 id="experience-title">Experience</h2>
+        <ul class="entry-list">
+          <li class="entry">
+            <p class="when">November 2026 – Present</p>
+            <div>
+              <h3>Junior Developer</h3>
+              <p class="entry-meta">Luul</p>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="when">September 2026 – Present</p>
+            <div>
+              <h3>Sales Assistant</h3>
+              <p class="entry-meta">Screwfix, Swiss Cottage</p>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="when">January 2026 – June 2026</p>
+            <div>
+              <h3>Support Engineer</h3>
+              <p class="entry-meta">Cerco</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="wrap">
+        <h2 id="education-title">Education and training</h2>
+        <ul class="entry-list">
+          <li class="entry">
+            <p class="when">July 2026 – Present</p>
+            <div>
+              <h3>Software Development Bootcamp</h3>
+              <p class="entry-meta">Fast-track coding bootcamp</p>
+            </div>
+          </li>
+          <li class="entry">
+            <p class="when">2023 – 2024</p>
+            <div>
+              <h3>Civil Engineering</h3>
+              <p class="entry-meta">London South Bank University</p>
+              <p class="entry-detail">One year completed.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Contact</h2>
+        <p class="section-intro">
+          Get in touch by email, GitHub or LinkedIn.
+        </p>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-kind">Email</span>
+            <a href="mailto:guleda055@gmail.com">guleda055@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-kind">GitHub</span>
+            <a href="https://github.com/guled2305-byte" target="_blank" rel="noopener noreferrer">github.com/guled2305-byte</a>
+          </li>
+          <li>
+            <span class="contact-kind">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/guled-ahmed-b4265b307/" target="_blank" rel="noopener noreferrer">linkedin.com/in/guled-ahmed-b4265b307</a>
+          </li>
+        </ul>
+        <p class="cta">
+          <a class="button" href="mailto:guleda055@gmail.com">Contact me</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-name">Guled Ahmed</p>
+      <p class="footer-role">Junior Developer · London, UK</p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://github.com/guled2305-byte" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/guled-ahmed-b4265b307/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="mailto:guleda055@gmail.com">Email</a></li>
+        </ul>
+      </nav>
+      <p class="footer-note">© 2026 Guled Ahmed</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
